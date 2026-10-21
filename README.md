@@ -139,9 +139,9 @@ The dashboard includes:
 
 Based on the patterns observed, I would prioritise three areas for further work:
 
-Monitor readmission rates: Track 30-day readmission by diagnosis, age group, and previous inpatient utilisation, using consistent definitions and denominators.
+- **Monitor readmission rates:** Track 30-day readmission by diagnosis, age group, and previous inpatient utilisation, using consistent definitions and denominators.
 
-Review repeat hospital utilisation: Examine encounters involving repeated inpatient visits to understand patient needs and identify opportunities for appropriate follow-up support.
+- **Review repeat hospital utilisation:** Examine encounters involving repeated inpatient visits to understand patient needs and identify opportunities for appropriate follow-up support.
 
-Improve resource visibility: Compare hospital stay duration and medication usage across relevant groups, then review substantial differences with the appropriate clinical and operational teams.
+- **Improve resource visibility:** Compare hospital stay duration and medication usage across relevant groups, then review substantial differences with the appropriate clinical and operational teams.
 
